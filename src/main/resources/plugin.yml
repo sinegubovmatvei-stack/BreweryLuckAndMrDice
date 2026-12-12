@@ -1,0 +1,6 @@
+name: BreweryLuckAndMrDice
+version: 1.0.0
+main: ru.sinegubov.breweryluck.BreweryLuckAndMrDice
+api-version: '1.21'
+softdepend: [BreweryX]
+description: Многоуровневое казино с интеграцией BreweryX

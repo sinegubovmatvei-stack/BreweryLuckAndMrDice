@@ -32,6 +32,11 @@ public class CooldownManager {
         save();
     }
 
+    public void resetAll(UUID uuid) {
+        config.set(uuid.toString(), null);
+        save();
+    }
+
     public void save() {
         try {
             config.save(file);

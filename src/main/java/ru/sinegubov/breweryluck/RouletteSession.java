@@ -204,7 +204,7 @@ public class RouletteSession {
     private CasinoTier.RewardEntry rollReward() {
         int totalWeight = tier.getNothingWeight();
         if (tier == CasinoTier.ALCOHOL) {
-            totalWeight += 80;
+            totalWeight += tier.getAlcoholWeight();
         } else {
             for (var r : tier.getRewards()) totalWeight += r.weight();
         }
@@ -213,7 +213,7 @@ public class RouletteSession {
         if (roll < tier.getNothingWeight()) return null;
 
         if (tier == CasinoTier.ALCOHOL) {
-            return new CasinoTier.RewardEntry(Material.POTION, 80, 1, 3);
+            return new CasinoTier.RewardEntry(Material.POTION, tier.getAlcoholWeight(), tier.getAlcoholMin(), tier.getAlcoholMax());
         }
 
         int current = tier.getNothingWeight();
@@ -260,3 +260,4 @@ public class RouletteSession {
         gui.setItem(22, marker);
     }
 }
+

@@ -1,0 +1,60 @@
+tiers:
+  EASY:
+    title: "§a§lЛёгкое казино"
+    icon: COAL
+    cooldown-minutes: 120
+    cost-amount: 1
+    nothing-weight: 30
+    rewards:
+      - "COAL:15:1:10"
+      - "IRON_INGOT:10:1:10"
+      - "STICK:15:1:10"
+      - "STRING:15:1:10"
+      - "BONE:15:1:10"
+
+  MEDIUM:
+    title: "§e§lСреднее казино"
+    icon: GOLD_INGOT
+    cooldown-minutes: 120
+    cost-amount: 1
+    nothing-weight: 30
+    rewards:
+      - "GOLD_INGOT:10:1:10"
+      - "LAPIS_LAZULI:15:1:10"
+      - "QUARTZ:15:1:10"
+      - "GUNPOWDER:15:1:10"
+      - "REDSTONE:15:1:10"
+
+  HARD:
+    title: "§c§lТяжёлое казино"
+    icon: DIAMOND
+    cooldown-minutes: 180
+    cost-amount: 2
+    nothing-weight: 65
+    rewards:
+      - "DIAMOND:10:1:4"
+      - "EMERALD:10:1:4"
+      - "GHAST_TEAR:10:1:4"
+      - "NETHERITE_SCRAP:5:1:2"
+
+  IMPOSSIBLE:
+    title: "§4§lНевозможное казино"
+    icon: NETHERITE_INGOT
+    cooldown-minutes: 240
+    cost-amount: 2
+    nothing-weight: 70
+    rewards:
+      - "DRAGON_BREATH:5:1:3"
+      - "NETHERITE_INGOT:5:1:3"
+      - "DIAMOND:10:1:7"
+      - "EMERALD:10:1:7"
+
+  ALCOHOL:
+    title: "§6§lАлкогольное казино"
+    icon: BREWING_STAND
+    cooldown-minutes: 60
+    cost-amount: 32
+    nothing-weight: 20
+    alcohol-weight: 80
+    min-amount: 1
+    max-amount: 3

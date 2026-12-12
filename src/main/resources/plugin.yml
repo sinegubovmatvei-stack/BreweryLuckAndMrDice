@@ -4,3 +4,14 @@ main: ru.sinegubov.breweryluck.BreweryLuckAndMrDice
 api-version: '1.21'
 softdepend: [BreweryX]
 description: Многоуровневое казино с интеграцией BreweryX
+
+commands:
+  mrdice:
+    description: Управление плагином BreweryLuckAndMrDice
+    usage: /mrdice <reload|reset> [игрок]
+    permission: mrdice.admin
+
+permissions:
+  mrdice.admin:
+    description: Доступ к админ-командам казино
+    default: op

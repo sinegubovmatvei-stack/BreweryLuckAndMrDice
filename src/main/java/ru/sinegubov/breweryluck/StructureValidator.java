@@ -86,7 +86,7 @@ public class StructureValidator {
                 && isAttachedOpenIronTrapdoor(center.getRelative(face2), face2);
     }
 
-    private static boolean isAttachedOpenIronTrapdoor(Block trapBlock, Block expectedFacing) {
+    private static boolean isAttachedOpenIronTrapdoor(Block trapBlock, BlockFace expectedFacing) {
         if (trapBlock.getType() != Material.IRON_TRAPDOOR) return false;
         BlockData data = trapBlock.getBlockData();
         if (data instanceof TrapDoor trapDoor && data instanceof Directional dir) {
